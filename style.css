@@ -1,0 +1,141 @@
+/* Google Fonts & Reset */
+body {
+  font-family: 'Open Sans', sans-serif;
+  color: #334155; /* slate gray */
+  overflow-x: hidden;
+  background-color: #F8FAFC; /* light background */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+  color: #0F172A; /* dark navy */
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #a18cd1, #fbc2eb); /* blue + teal */
+  min-height: 100vh;
+  padding-top: 150px;
+  padding-bottom: 100px;
+  position: relative;
+}
+
+.profile-img {
+  border-color: #0EA5E9 !important; /* blue */
+  transition: transform 0.3s;
+}
+
+.profile-img:hover {
+  transform: scale(1.05);
+}
+
+/* Buttons */
+.btn-info {
+  background: #0EA5E9; /* primary blue */
+  border: none;
+  transition: all 0.3s;
+  color: white;
+}
+
+.btn-info:hover {
+  background: #0284C7; /* darker blue */
+  transform: translateY(-2px);
+}
+
+/* Sections */
+section {
+  position: relative;
+}
+
+/* Skill Cards */
+.skill-card {
+  opacity: 0;
+  transform: scale(0.95);
+  transition: all 0.4s ease-in-out;
+}
+
+.skill-card.show {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.skill-card:hover {
+  transform: scale(1.08);
+}
+
+.skill-card .p-4 {
+  transition: all 0.3s;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  border-radius: 12px;
+}
+
+.skill-card:hover .p-4 {
+  box-shadow: 0 14px 28px rgba(14,165,233,0.3); /* blue glow */
+  border-color: #14B8A6; /* teal border */
+}
+
+/* Project Cards */
+.hover-lift {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  transform: scale(0.98);
+}
+
+.hover-lift:hover {
+  transform: scale(1.05);
+  box-shadow: 0 14px 28px rgba(14,165,233,0.3); /* blue glow */
+}
+
+/* Form Styling */
+form {
+  border-radius: 15px;
+  background-color: #ffffff;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.05);
+}
+
+/* Footer */
+footer {
+  background: #ffffff;
+  font-size: 0.9rem;
+  color: #334155;
+}
+
+footer a {
+  color: #0EA5E9;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: #14B8A6; /* teal accent */
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate__fadeInUp {
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 180px;
+  }
+
+  h1 {
+    font-size: 2.3rem;
+  }
+
+  .btn-lg {
+    font-size: 1rem;
+    padding: 10px 20px;
+  }
+}
